@@ -20,7 +20,7 @@
 The data model follows the class diagram in `docs/uml/`.
 - `Customer`: name, phone
 - `Table`: number, seats; method `isFree(date, time)`
-- `Booking`: date, time, guests, status (`requested`, `confirmed`,
+- `Booking`: date, time, guests, confirmationNumber, status (`requested`, `confirmed`,
   `cancelled`); methods `confirm()` and `cancel()`
 - `PreOrder`: list of order items; methods `total()` and `startCookingTime()`
 - `OrderItem`: menu item, quantity; method `subtotal()`

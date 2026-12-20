@@ -27,7 +27,7 @@ dishes so the food is ready when they arrive.
 - Check whether a table is free; if not, suggest another time
 - Pre-order dishes with quantities and a total in UZS
   (at least 2 hours before the booking)
-- Booking confirmation with a confirmation number
+- Immediate booking confirmation with a confirmation number
 - My bookings: list with status (requested, confirmed, cancelled) and cancel
 
 ## Not in the first version
